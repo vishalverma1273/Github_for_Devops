@@ -1,0 +1,27 @@
+ 2 python testing.py                                                                                                                     
+   3 python testing.py                                                                                                                     
+   4 ls                                                                                                                                    
+   5 ls -l                                                                                                                                 
+   6 rm .\testing.py                                                                                                                       
+   7 python testing.py                                                                                                                     
+   8 git init                                                                                                                              
+   9 clear                                                                                                                                 
+  10 ls -a                                                                                                                                 
+  11 ls -a                                                                                                                                 
+  12 ls                                                                                                                                    
+  13 git status                                                                                                                            
+  14 python .\testing.py                                                                                                                   
+  15 git status                                                                                                                            
+  16 git status                                                                                                                            
+  17 git add .                                                                                                                             
+  18 git status                                                                                                                            
+  19 git rm --cached .                                                                                                                     
+  20 git status                                                                                                                            
+  21 git rm --cached testing.py                                                                                                            
+  22 git status                                                                                                                            
+  23 git status                                                                                                                            
+  24 rm .\testing.py                                                                                                                       
+  25 git status                                                                                                                            
+  26 git restore testing.py                                                                                                                
+  27 git status                                                                                                                            
+  28 git history       
